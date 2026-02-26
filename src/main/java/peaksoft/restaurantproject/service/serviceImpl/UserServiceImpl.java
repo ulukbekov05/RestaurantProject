@@ -122,8 +122,7 @@ public class UserServiceImpl implements UserService {
         User user = userRepo.findById(userId)
                 .orElseThrow(() -> new NoSuchElementException("Колдонуучу табылган жок"));
         if (user.getStatus() != ApplicationStatus.PENDING) {
-            throw new IllegalArgumentException("Бул заявка күтүү статусунда эмес");
-        }
+            throw new IllegalArgumentException("Бул заявка күтүү статусунда эмес");}
         user.setStatus(ApplicationStatus.APPROVED);
         return new SimpleResponse(HttpStatus.OK, "Заявка кабыл алынды");
     }

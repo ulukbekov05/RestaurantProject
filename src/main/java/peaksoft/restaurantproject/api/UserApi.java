@@ -1,6 +1,7 @@
 package peaksoft.restaurantproject.api;
 
 import lombok.RequiredArgsConstructor;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import peaksoft.restaurantproject.dto.SimpleResponse;
 import peaksoft.restaurantproject.dto.user.UserRequest;
@@ -36,11 +37,13 @@ public class UserApi {
         return userService.rejectApplication(id);
     }
 
-
+    @PreAuthorize("hasAnyAuthority('ADMIN')")
     @PostMapping
     public SimpleResponse createEmployee(@RequestBody UserRequest request) {
         return userService.createEmployee(request);
     }
+
+    @PreAuthorize("hasAnyAuthority('ADMIN')")
     @GetMapping
     public List<UserResponse> getAllEmployees() {
         return userService.getAllEmployees();

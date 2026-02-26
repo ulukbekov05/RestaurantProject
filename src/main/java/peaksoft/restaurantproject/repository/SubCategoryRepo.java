@@ -27,6 +27,5 @@ SELECT new peaksoft.restaurantproject.dto.subCategory.SubCategoryResponse( s.id,
     List<SubCategoryResponse> getAllSubCategoryResponses();
 
 
-    // Проверка существования подкатегории с таким именем в категории
     boolean existsByNameAndCategoryId(String name, Long categoryId);
 }

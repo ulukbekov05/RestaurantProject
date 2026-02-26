@@ -72,9 +72,7 @@ public class RestaurantServiceImpl implements RestaurantService {
             return SimpleResponse
                     .builder()
                     .httpStatus(HttpStatus.BAD_REQUEST)
-                    .message("Максимальное количество сотрудников в ресторане не может превышать 15!")
-                    .build();
-        }
+                    .message("Максимальное количество сотрудников в ресторане не может превышать 15!").build();}
         restaurant.setName(request.name());
         restaurant.setLocation(request.location());
         restaurant.setRestType(request.restType());

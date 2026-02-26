@@ -3,7 +3,10 @@ package peaksoft.restaurantproject.service;
 import peaksoft.restaurantproject.dto.SimpleResponse;
 import peaksoft.restaurantproject.dto.user.UserRequest;
 import peaksoft.restaurantproject.dto.user.UserResponse;
+import peaksoft.restaurantproject.entity.User;
+
 import java.util.List;
+import java.util.Optional;
 
 public interface UserService {
     SimpleResponse applyForJob(UserRequest request);
@@ -15,6 +18,5 @@ public interface UserService {
     UserResponse getEmployeeById(Long id);
     List<UserResponse> getEmployeesByRestaurant(Long restaurantId);
     SimpleResponse updateEmployee(Long id, UserRequest request);
-
     SimpleResponse deleteEmployee(Long id);
 }

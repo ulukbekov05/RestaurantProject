@@ -45,9 +45,7 @@ public class SubCategoryApi {
     }
 
     @PutMapping("/{id}")
-    public SimpleResponse updateSubCategory(
-            @PathVariable Long id,
-            @RequestBody SubCategoryRequest request) {
+    public SimpleResponse updateSubCategory(@PathVariable Long id, @RequestBody SubCategoryRequest request) {
         return subCategoryService.updateSubCategory(id, request);
     }
 

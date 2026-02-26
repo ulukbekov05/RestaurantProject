@@ -19,16 +19,9 @@ public interface RestaurantRepo extends JpaRepository<Restaurant, Long> {
 
     @Query("""
     SELECT new peaksoft.restaurantproject.dto.restaurant.RestaurantResponse(
-        r.id,
-        r.name,
-        r.location,
-        r.restType,
-        r.numberOfEmployees,
-        r.service,
-        SIZE(r.users),
+   r.id, r.name,  r.location, r.restType, r.numberOfEmployees, r.service, SIZE(r.users),
         CASE WHEN SIZE(r.users) < r.numberOfEmployees THEN true ELSE false END,
-        r.numberOfEmployees - SIZE(r.users))
-    FROM Restaurant r""")
+        r.numberOfEmployees - SIZE(r.users))  FROM Restaurant r""")
     List<RestaurantResponse> getAllRestaurants();
 
 

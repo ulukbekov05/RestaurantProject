@@ -8,6 +8,6 @@ public record RestaurantResponse(
         int numberOfEmployees,
         String service,
         int currentEmployeeCount,
-        boolean hasVacancy,
-        int availablePositions
+       boolean hasVacancy,
+       int availablePositions
 ) {}

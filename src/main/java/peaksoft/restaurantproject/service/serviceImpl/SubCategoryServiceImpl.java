@@ -109,4 +109,6 @@ public class SubCategoryServiceImpl implements SubCategoryService {
                 .httpStatus(HttpStatus.OK)
                 .message("Подкатегория с ID " + id + " успешно удалена").build();
     }
+
+
 }

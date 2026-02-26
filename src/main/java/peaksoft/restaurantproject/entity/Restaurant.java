@@ -25,13 +25,13 @@ public class Restaurant {
     private List<User> users;
 
 
-    public int getCurrentEmployeeCount() {
-        return users != null ? users.size() : 0;
-    }
-    public boolean hasVacancy() {
-        return getCurrentEmployeeCount() < numberOfEmployees;
-    }
-    public int getAvailablePositions() {
-        return numberOfEmployees - getCurrentEmployeeCount();
-    }
+        public int getCurrentEmployeeCount() {
+            return users != null ? users.size() : 0;
+        }
+        public boolean hasVacancy() {
+            return getCurrentEmployeeCount() < numberOfEmployees;
+        }
+        public int getAvailablePositions() {
+            return numberOfEmployees - getCurrentEmployeeCount();
+        }
 }
